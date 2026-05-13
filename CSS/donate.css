@@ -1,0 +1,229 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+
+/* NAVBAR */
+.navbar{
+    background:#073D99;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:24px 80px;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:14px;
+    text-transform:uppercase;
+}
+
+.donate-button{
+    background:#BB2409;
+    padding:10px 18px;
+    border-radius:3px;
+    font-weight:bold;
+}
+
+
+
+
+
+
+
+body{
+    background:#efefef;
+}
+
+/* TOP SECTION */
+
+.top-section{
+    width:100%;
+    height:300px;
+    background:#1557c0;
+    display:flex;
+    align-items:center;
+    padding-left:70px;
+}
+
+.top-title{
+    color:white;
+    font-size:50px;
+    font-weight:700;
+    letter-spacing:1px;
+    margin-left: 25px;
+}
+
+/* MIDDLE SECTION */
+
+.middle-section{
+    width:100%;
+    padding:80px  100px;
+    background:#efefef;
+}
+
+.middle-text{
+    max-width:1000px;
+    font-size:12px;
+    line-height:22px;
+    color:#000000;
+    margin-bottom:20px;
+}
+
+
+
+
+.middle-area{
+    width:100%;
+    font-size: 12px;
+    padding-top: 16px;
+   margin-bottom: 12px;
+}
+
+.input-box{
+    width:100%;
+    height:36px;
+    margin-bottom:16px;
+    border:1px solid #000000;
+    outline:none;
+    padding-left:14px;
+    font-size:12px;
+    background:white;
+}
+
+
+.middle-area label{
+  font-size: 12px; 
+  margin-bottom: 4px;
+}
+
+
+.upload-box{
+    width:180px;
+    height:120px;
+    background:#dddddd;
+    border:1px solid #c5c5c5;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.upload-icon{
+    font-size:28px;
+    color:#777;
+}
+
+.upload-text{
+    font-size:11px;
+    color:#777;
+}
+
+.submit-btn{
+    border:none;
+    background:#BB2409;
+    color:white;
+    font-size:12px;
+    font-weight:500;
+    padding:10px 25px;
+    cursor:pointer;
+    border-radius: 3px;
+}
+
+/* FOOTER */
+.footer{
+    background-color: #1f56b5;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 80px;
+    flex-wrap: wrap;
+}
+
+.footer-box{
+    width: 30%;
+}
+
+.footer-logo{
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.newsletter{
+    font-size:15px;
+    margin-bottom:10px;
+}
+
+
+
+/* NEWSLETTER */
+.newsletter{
+    margin-top: 12px;
+    
+}
+
+.newsletter input{
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+}
+
+.newsletter button{
+    padding: 8px 12px;
+    background-color: #BB2409;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* QUICK LINKS */
+.footer-box ul{
+    list-style: none;
+    margin-top: 12px;
+}
+
+.footer-box ul li{
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    padding-bottom: 5px;
+}
+
+.socials{
+    display:flex;
+    gap:12px;
+    margin-top:12px;
+    
+}
+
+.social-circle{
+    width:64px;
+    height:64px;
+    border:4px solid white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:50px;
+    cursor:pointer;
+}
